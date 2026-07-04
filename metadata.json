@@ -1,0 +1,6 @@
+{
+  "name": "MCE Alumni SkillBridge",
+  "description": "An ultra-premium, futuristic educational platform helping MCE students learn future-ready capabilities, build hands-on projects, and solve meaningful societal problems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
